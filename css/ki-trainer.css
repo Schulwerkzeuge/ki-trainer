@@ -132,6 +132,14 @@ body {
   .top-bar { padding: 12px 12px; gap: 8px; }
   .status-pill span { display: none; }
 }
+/* Installierte Web-App auf iPad/iPhone: iPadOS legt über die obersten gut 20 pt einen Unschärfe-Verlauf
+   (gemessen mit iPadOS 27). Die Leiste bekommt dort oben leeren Raum, damit Titel und Knöpfe scharf bleiben.
+   -webkit-touch-callout gibt es nur in Safari auf iPad/iPhone. */
+@media (display-mode: standalone) {
+  @supports (-webkit-touch-callout: none) {
+    .top-bar { padding-top: 38px; }
+  }
+}
 .btn-back {
   background: var(--surf2); border: 1px solid var(--border);
   border-radius: 8px; padding: 6px 12px;

@@ -1,5 +1,9 @@
 # Änderungen
 
+## 1.5.6 – November 2026
+
+- **Installierte App auf iPad/iPhone:** iPadOS zeichnet oben über der Seite einen Unschärfe-Verlauf. Die obere Leiste bekommt dort jetzt leeren Raum, Titel und Knöpfe bleiben scharf. Im Browser-Fenster und auf anderen Geräten ändert sich nichts.
+
 ## 1.5.5 – November 2026
 
 - **Als Web-App installierbar:** Der KI-Trainer lässt sich auf den Home-Bildschirm oder ins Startmenü legen und öffnet sich dann in einem eigenen Fenster. Dabei wird nichts vorab gespeichert; ohne Netz startet er weiterhin nicht. Neu ist der Ordner `symbole/` – wer den Trainer auf einem eigenen Server betreibt, muss ihn mit hochladen.
